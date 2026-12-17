@@ -1,0 +1,39 @@
+{
+  "note": "Fictional carriers and prices, for demonstration only.",
+  "carriers": [
+    {
+      "id": "ipe",
+      "name": "Expresso Ipê",
+      "cubicFactorKgM3": 300,
+      "maxWeightKg": 30,
+      "bands": [
+        { "upToKm": 150, "baseBRL": 18.9, "perKgBRL": 1.1, "days": 1 },
+        { "upToKm": 600, "baseBRL": 24.5, "perKgBRL": 1.9, "days": 2 },
+        { "upToKm": 1500, "baseBRL": 32.0, "perKgBRL": 3.2, "days": 4 },
+        { "upToKm": 4500, "baseBRL": 45.0, "perKgBRL": 4.8, "days": 7 }
+      ]
+    },
+    {
+      "id": "rodosul",
+      "name": "RodoSul Cargas",
+      "cubicFactorKgM3": 250,
+      "maxWeightKg": 200,
+      "bands": [
+        { "upToKm": 150, "baseBRL": 35.0, "perKgBRL": 0.6, "days": 2 },
+        { "upToKm": 600, "baseBRL": 42.0, "perKgBRL": 0.95, "days": 3 },
+        { "upToKm": 1500, "baseBRL": 55.0, "perKgBRL": 1.6, "days": 6 },
+        { "upToKm": 4500, "baseBRL": 70.0, "perKgBRL": 2.4, "days": 10 }
+      ]
+    },
+    {
+      "id": "jacare",
+      "name": "Jacaré Express",
+      "cubicFactorKgM3": 167,
+      "maxWeightKg": 10,
+      "bands": [
+        { "upToKm": 600, "baseBRL": 29.9, "perKgBRL": 3.5, "days": 1 },
+        { "upToKm": 1500, "baseBRL": 39.9, "perKgBRL": 5.5, "days": 2 }
+      ]
+    }
+  ]
+}
