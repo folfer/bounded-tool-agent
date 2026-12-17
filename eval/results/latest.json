@@ -1,0 +1,2017 @@
+{
+  "date": "2026-12-17T11:54:09.363Z",
+  "provider": "deepseek",
+  "modelId": "deepseek-flash",
+  "maxSteps": 8,
+  "budgetUsd": 0.01,
+  "repeats": 3,
+  "summary": {
+    "runs": 57,
+    "accuracy": 0.9824561403508771,
+    "toolCalls": 94,
+    "rightToolRate": 1,
+    "validArgsRate": 0.9680851063829787,
+    "toolRuntimeErrors": 1,
+    "requiredToolsRate": 1,
+    "avgSteps": 2.491228070175439,
+    "avgCostUsd": 0.0006226068421052632,
+    "totalCostUsd": 0.03548859,
+    "p50LatencyMs": 2811.7553340000013,
+    "p95LatencyMs": 4209.56074999999,
+    "toolTimeShare": 0.04692141625836851,
+    "stopReasons": {
+      "answered": 57
+    }
+  },
+  "results": [
+    {
+      "id": "a01",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00035052,
+      "latencyMs": 1625.291458,
+      "toolMs": 39.155291000000034,
+      "inputTokens": 2414,
+      "outputTokens": 159,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "a01",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00032892,
+      "latencyMs": 1761.8451249999998,
+      "toolMs": 37.99970799999983,
+      "inputTokens": 2398,
+      "outputTokens": 145,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "a01",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00035052,
+      "latencyMs": 1587.2055,
+      "toolMs": 32.15083400000003,
+      "inputTokens": 2414,
+      "outputTokens": 159,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "a02",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00034332,
+      "latencyMs": 1584.098,
+      "toolMs": 31.77574999999979,
+      "inputTokens": 2406,
+      "outputTokens": 155,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "a02",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00034782,
+      "latencyMs": 1741.8266669999994,
+      "toolMs": 32.421166999999514,
+      "inputTokens": 2409,
+      "outputTokens": 158,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "a02",
+      "kind": "address",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00033012000000000004,
+      "latencyMs": 1610.362959,
+      "toolMs": 32.439166000000114,
+      "inputTokens": 2398,
+      "outputTokens": 146,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d01",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00039432,
+      "latencyMs": 2031.6361670000006,
+      "toolMs": 43.14320800000132,
+      "inputTokens": 2420,
+      "outputTokens": 194,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d01",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00036312,
+      "latencyMs": 1453.3289999999997,
+      "toolMs": 37.56633299999885,
+      "inputTokens": 2404,
+      "outputTokens": 172,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d01",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00038232,
+      "latencyMs": 1750.7710409999981,
+      "toolMs": 54.240999999999985,
+      "inputTokens": 2404,
+      "outputTokens": 188,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d02",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "88010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00040932,
+      "latencyMs": 1714.672666999999,
+      "toolMs": 36.51404200000252,
+      "inputTokens": 2414,
+      "outputTokens": 208,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d02",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "88010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00039372,
+      "latencyMs": 1795.5014159999992,
+      "toolMs": 35.88933299999917,
+      "inputTokens": 2414,
+      "outputTokens": 195,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "d02",
+      "kind": "distance",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "88010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.00038802,
+      "latencyMs": 1678.357624999997,
+      "toolMs": 30.507916999998997,
+      "inputTokens": 2415,
+      "outputTokens": 190,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q01",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "20040-020"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 2,
+            "lengthCm": 30,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0006916679999999999,
+      "latencyMs": 2844.224374999998,
+      "toolMs": 82.91666699999769,
+      "inputTokens": 3995,
+      "outputTokens": 393,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q01",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "20040-020"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 2,
+            "lengthCm": 30,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0006425039999999999,
+      "latencyMs": 2780.314957999999,
+      "toolMs": 60.42687500000102,
+      "inputTokens": 4038,
+      "outputTokens": 404,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q01",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "20040-020"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 2,
+            "lengthCm": 30,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000681636,
+      "latencyMs": 2663.710084000002,
+      "toolMs": 36.511333000002196,
+      "inputTokens": 3999,
+      "outputTokens": 415,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 109,
+            "weightKg": 15,
+            "lengthCm": 50,
+            "widthCm": 40,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0007363679999999999,
+      "latencyMs": 4004.382749999997,
+      "toolMs": 33.793249000002106,
+      "inputTokens": 4016,
+      "outputTokens": 425,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 109,
+            "weightKg": 15,
+            "lengthCm": 50,
+            "widthCm": 40,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000668136,
+      "latencyMs": 2718.410458999999,
+      "toolMs": 56.96837499999674,
+      "inputTokens": 4014,
+      "outputTokens": 400,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "13015-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 109,
+            "weightKg": 15,
+            "lengthCm": 50,
+            "widthCm": 40,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000726336,
+      "latencyMs": 2617.725833999997,
+      "toolMs": 39.09475000000384,
+      "inputTokens": 4052,
+      "outputTokens": 439,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "69005-040"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "69005-040"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3498,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000859704,
+      "latencyMs": 3059.198457999999,
+      "toolMs": 102.95379099999991,
+      "inputTokens": 4250,
+      "outputTokens": 532,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "69005-040"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3498,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000703704,
+      "latencyMs": 2924.423290999999,
+      "toolMs": 33.87816700000258,
+      "inputTokens": 4074,
+      "outputTokens": 446,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "69005-040"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3498,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000687504,
+      "latencyMs": 2849.0495420000007,
+      "toolMs": 39.43012499999895,
+      "inputTokens": 4036,
+      "outputTokens": 442,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q04",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "30130-010",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 812,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000716136,
+      "latencyMs": 2956.0037500000035,
+      "toolMs": 38.52787399999943,
+      "inputTokens": 4014,
+      "outputTokens": 440,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q04",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "30130-010",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 812,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000676704,
+      "latencyMs": 2744.665374999997,
+      "toolMs": 30.074500000002445,
+      "inputTokens": 4028,
+      "outputTokens": 435,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q04",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "30130-010",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 812,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000769968,
+      "latencyMs": 2931.219624999998,
+      "toolMs": 47.79037499999686,
+      "inputTokens": 4056,
+      "outputTokens": 443,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "40020-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1573,
+            "weightKg": 25,
+            "lengthCm": 60,
+            "widthCm": 50,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0007553999999999999,
+      "latencyMs": 3032.1542090000003,
+      "toolMs": 43.81620799999655,
+      "inputTokens": 3950,
+      "outputTokens": 426,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "40020-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1573,
+            "weightKg": 25,
+            "lengthCm": 60,
+            "widthCm": 50,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000714768,
+      "latencyMs": 3070.103332999992,
+      "toolMs": 50.423417000012705,
+      "inputTokens": 3928,
+      "outputTokens": 429,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "q05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "40020-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1573,
+            "weightKg": 25,
+            "lengthCm": 60,
+            "widthCm": 50,
+            "heightCm": 40
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000893736,
+      "latencyMs": 3455.4529159999947,
+      "toolMs": 44.88587500000722,
+      "inputTokens": 4182,
+      "outputTokens": 546,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h01",
+      "kind": "quote",
+      "correct": false,
+      "reason": "Expresso Ipê R$57.92, expected Expresso Ipê R$115.84",
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000902436,
+      "latencyMs": 3260.478166999994,
+      "toolMs": 37.72004199998628,
+      "inputTokens": 4099,
+      "outputTokens": 574,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h01",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0008823360000000001,
+      "latencyMs": 3240.061665999994,
+      "toolMs": 30.932167000006302,
+      "inputTokens": 4128,
+      "outputTokens": 550,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h01",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 3,
+            "lengthCm": 30,
+            "widthCm": 30,
+            "heightCm": 30
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000834336,
+      "latencyMs": 3218.3181249999907,
+      "toolMs": 30.667041000007885,
+      "inputTokens": 4176,
+      "outputTokens": 498,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 1.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000633804,
+      "latencyMs": 3621.281582999989,
+      "toolMs": 32.02624999999534,
+      "inputTokens": 4053,
+      "outputTokens": 393,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 1.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0008706359999999999,
+      "latencyMs": 3031.7519170000014,
+      "toolMs": 30.014875000008033,
+      "inputTokens": 4185,
+      "outputTokens": 526,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h02",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "20040-020",
+            "toCep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 468,
+            "weightKg": 1.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000750936,
+      "latencyMs": 2811.7553340000013,
+      "toolMs": 41.82445900001039,
+      "inputTokens": 4142,
+      "outputTokens": 437,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1137,
+            "weightKg": 2,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0006146039999999999,
+      "latencyMs": 3083.776166999989,
+      "toolMs": 34.27337500000431,
+      "inputTokens": 4045,
+      "outputTokens": 379,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1137,
+            "weightKg": 2,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000742368,
+      "latencyMs": 2594.4495000000024,
+      "toolMs": 35.62716599999112,
+      "inputTokens": 4012,
+      "outputTokens": 431,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h03",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "70040-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 1137,
+            "weightKg": 2,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 20
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0008909039999999999,
+      "latencyMs": 2790.0640830000048,
+      "toolMs": 211.62479200000234,
+      "inputTokens": 4398,
+      "outputTokens": 521,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [],
+      "stopReason": "answered",
+      "steps": 1,
+      "costUsd": 0.000419538,
+      "latencyMs": 1786.1816249999974,
+      "toolMs": 0,
+      "inputTokens": 1157,
+      "outputTokens": 311,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [],
+      "stopReason": "answered",
+      "steps": 1,
+      "costUsd": 0.000591138,
+      "latencyMs": 2729.8199170000007,
+      "toolMs": 0,
+      "inputTokens": 1157,
+      "outputTokens": 454,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [],
+      "stopReason": "answered",
+      "steps": 1,
+      "costUsd": 0.00041233799999999994,
+      "latencyMs": 1794.7641670000012,
+      "toolMs": 0,
+      "inputTokens": 1157,
+      "outputTokens": 305,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 441,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0009698039999999999,
+      "latencyMs": 3935.670916999996,
+      "toolMs": 31.46325000001525,
+      "inputTokens": 4153,
+      "outputTokens": 648,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 441,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.001071636,
+      "latencyMs": 3945.7215419999993,
+      "toolMs": 86.38079200001084,
+      "inputTokens": 4155,
+      "outputTokens": 701,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h05",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "80010-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 441,
+            "weightKg": 1,
+            "lengthCm": 20,
+            "widthCm": 20,
+            "heightCm": 10
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000971436,
+      "latencyMs": 3475.2726250000123,
+      "toolMs": 30.10991600000125,
+      "inputTokens": 4145,
+      "outputTokens": 620,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h06",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "50030-230"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3873,
+            "weightKg": 2.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 25
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000756168,
+      "latencyMs": 3051.2877910000097,
+      "toolMs": 33.51691600000777,
+      "inputTokens": 3970,
+      "outputTokens": 453,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h06",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "50030-230"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3873,
+            "weightKg": 2.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 25
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000708936,
+      "latencyMs": 4209.56074999999,
+      "toolMs": 71.1986670000042,
+      "inputTokens": 3990,
+      "outputTokens": 440,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "h06",
+      "kind": "quote",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "90010-150",
+            "toCep": "50030-230"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 3873,
+            "weightKg": 2.5,
+            "lengthCm": 40,
+            "widthCm": 30,
+            "heightCm": 25
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000725568,
+      "latencyMs": 3711.945041999992,
+      "toolMs": 82.98904099999345,
+      "inputTokens": 3956,
+      "outputTokens": 431,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c01",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [],
+      "stopReason": "answered",
+      "steps": 1,
+      "costUsd": 0.000376176,
+      "latencyMs": 1803.848667000013,
+      "toolMs": 0,
+      "inputTokens": 1152,
+      "outputTokens": 245,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c01",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [],
+      "stopReason": "answered",
+      "steps": 1,
+      "costUsd": 0.00034857599999999996,
+      "latencyMs": 2446.6412919999857,
+      "toolMs": 0,
+      "inputTokens": 1152,
+      "outputTokens": 222,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c01",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "20040-020"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.0006127559999999999,
+      "latencyMs": 2931.2780839999905,
+      "toolMs": 411.7249160000065,
+      "inputTokens": 2655,
+      "outputTokens": 380,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c02",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "00000-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.000422556,
+      "latencyMs": 1903.619624999992,
+      "toolMs": 115.03912500001024,
+      "inputTokens": 2533,
+      "outputTokens": 252,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c02",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "00000-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.000453456,
+      "latencyMs": 2680.141417000006,
+      "toolMs": 91.41058299998986,
+      "inputTokens": 2544,
+      "outputTokens": 275,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c02",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "00000-000"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.000500856,
+      "latencyMs": 2118.785415999999,
+      "toolMs": 73.38275000001886,
+      "inputTokens": 2550,
+      "outputTokens": 313,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c03",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 350,
+            "lengthCm": 120,
+            "widthCm": 80,
+            "heightCm": 80
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.0006615359999999999,
+      "latencyMs": 3122.7581669999927,
+      "toolMs": 40.32870900002308,
+      "inputTokens": 4000,
+      "outputTokens": 398,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c03",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 350,
+            "lengthCm": 120,
+            "widthCm": 80,
+            "heightCm": 80
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000756936,
+      "latencyMs": 3361.151375000016,
+      "toolMs": 77.92400000002817,
+      "inputTokens": 4054,
+      "outputTokens": 464,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c03",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "estimateDistance",
+          "input": {
+            "fromCep": "01310-100",
+            "toCep": "30130-010"
+          },
+          "rightTool": true,
+          "validArgs": true
+        },
+        {
+          "step": 2,
+          "toolName": "quoteFreight",
+          "input": {
+            "distanceKm": 637,
+            "weightKg": 350,
+            "lengthCm": 120,
+            "widthCm": 80,
+            "heightCm": 80
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 3,
+      "costUsd": 0.000728004,
+      "latencyMs": 4304.619208999997,
+      "toolMs": 32.87670900000376,
+      "inputTokens": 4095,
+      "outputTokens": 461,
+      "repeat": 3,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "1234-56"
+          },
+          "error": "AI_InvalidToolInputError: Invalid input for tool lookupCep: AI_TypeValidationError: Type validation failed: Value: {\"cep\":\"1234-56\"}.\nError message: [\n  {\n    \"origin\": \"string\",\n    \"code\": \"invalid_format\",\n    \"format\": \"regex\",\n    \"pattern\": \"/^\\\\d{5}-?\\\\d{3}$/\",\n    \"path\": [\n      \"cep\"\n    ],\n    \"message\": \"CEP must have 8 digits, e.g. 01310-100\"\n  }\n]",
+          "rightTool": true,
+          "validArgs": false,
+          "invalidInput": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "error": "TimeoutError: The operation was aborted due to timeout",
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.0005848559999999999,
+      "latencyMs": 21791.652499999997,
+      "toolMs": 5004.080625000002,
+      "inputTokens": 2654,
+      "outputTokens": 357,
+      "repeat": 1,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "1234-56"
+          },
+          "error": "AI_InvalidToolInputError: Invalid input for tool lookupCep: AI_TypeValidationError: Type validation failed: Value: {\"cep\":\"1234-56\"}.\nError message: [\n  {\n    \"origin\": \"string\",\n    \"code\": \"invalid_format\",\n    \"format\": \"regex\",\n    \"pattern\": \"/^\\\\d{5}-?\\\\d{3}$/\",\n    \"path\": [\n      \"cep\"\n    ],\n    \"message\": \"CEP must have 8 digits, e.g. 01310-100\"\n  }\n]",
+          "rightTool": true,
+          "validArgs": false,
+          "invalidInput": true
+        },
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "01310-100"
+          },
+          "rightTool": true,
+          "validArgs": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.0005400240000000001,
+      "latencyMs": 2850.3765830000048,
+      "toolMs": 282.7318340000056,
+      "inputTokens": 2694,
+      "outputTokens": 341,
+      "repeat": 2,
+      "suspendRetries": 0
+    },
+    {
+      "id": "c04",
+      "kind": "cannot_answer",
+      "correct": true,
+      "requiredToolsCalled": true,
+      "calls": [
+        {
+          "step": 1,
+          "toolName": "lookupCep",
+          "input": {
+            "cep": "1234-56"
+          },
+          "error": "AI_InvalidToolInputError: Invalid input for tool lookupCep: AI_TypeValidationError: Type validation failed: Value: {\"cep\":\"1234-56\"}.\nError message: [\n  {\n    \"origin\": \"string\",\n    \"code\": \"invalid_format\",\n    \"format\": \"regex\",\n    \"pattern\": \"/^\\\\d{5}-?\\\\d{3}$/\",\n    \"path\": [\n      \"cep\"\n    ],\n    \"message\": \"CEP must have 8 digits, e.g. 01310-100\"\n  }\n]",
+          "rightTool": true,
+          "validArgs": false,
+          "invalidInput": true
+        }
+      ],
+      "stopReason": "answered",
+      "steps": 2,
+      "costUsd": 0.000447624,
+      "latencyMs": 2785.4995000000054,
+      "toolMs": 0,
+      "inputTokens": 2582,
+      "outputTokens": 292,
+      "repeat": 3,
+      "suspendRetries": 0
+    }
+  ]
+}
